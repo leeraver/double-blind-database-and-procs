@@ -1,0 +1,2 @@
+# Double-Blind Research Study Database, Views, and Stored Procedures
+This is a physical database for a company running multiple double-blind research studies in which patients are randomized.  The database, views, functions, and stored procedures are created in study-database-and-procedures.sql file, and CallsToStoredProcs.sql contains the queries to the database using the stored procedures.
